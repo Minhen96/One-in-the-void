@@ -13,7 +13,7 @@
 In this game, the theme is woven directly into the core mechanics. As your ship takes damage from the relentless meteorite field, it begins to malfunction:
 - **Drift**: Your stabilizers fail, causing the ship to pull in random directions.
 - **Control Inversion**: Impact shocks may temporarily reverse your steering.
-- **Visual Interference**: HUD elements flicker and glitch as your power core fluctuates.
+- **Engine Stutters**: Power outages cause your thrusters to unpredictably cut out, ignoring pilot input.
 
 ---
 
@@ -46,13 +46,13 @@ Enabled via the **Main Menu toggle**, this mode replaces core sound effects with
 Your mission follows a strict combat deployment path:
 - **Main Menu** → `Start` | `Quit`
 - **Level Select** → `Beginner` | `Intermediate` | `Hard`
-- **Gameplay** → survive the timer without running out of health
+- **Gameplay** → survive the course without running out of health
 
-| Level | Hits allowed | Survival time | Spawn rate | Meteor speed |
+| Level | Max Hits | Course Length | Spawn Interval | Meteor Speed |
 | :--- | :--- | :--- | :--- | :--- |
-| **Beginner** | 5 | 15 s | 0.9 s | 12 u/s |
-| **Intermediate** | 3 | 30 s | 0.55 s | 16 u/s |
-| **Hard** | 1 | 60 s | 0.35 s | 22 u/s|
+| **Beginner** | 8 | 50m | 1.1 s | 11 u/s |
+| **Intermediate** | 5 | 80m | 0.65 s | 17 u/s |
+| **Hard** | 3 | 120m | 0.4 s | 24 u/s|
 
 ---
 
