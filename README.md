@@ -11,12 +11,12 @@
 
 ## 📸 Screenshots
 
-| Story Intro | Main Menu |
-| :---: | :---: |
+|                                                   Story Intro                                                   |                                                   Main Menu                                                   |
+| :-------------------------------------------------------------------------------------------------------------: | :-----------------------------------------------------------------------------------------------------------: |
 | <img src="https://github.com/user-attachments/assets/5ef5c44c-0a34-4857-ad1d-1050bc555e93" alt="Story Intro" /> | <img src="https://github.com/user-attachments/assets/85fa5dc7-cdce-4b13-9ce3-005b60d6f922" alt="Main Menu" /> |
 
-| Spaceship Selection | Gameplay Action |
-| :---: | :---: |
+|                                                   Spaceship Selection                                                   |                                                   Gameplay Action                                                   |
+| :---------------------------------------------------------------------------------------------------------------------: | :-----------------------------------------------------------------------------------------------------------------: |
 | <img src="https://github.com/user-attachments/assets/7fef0497-475b-455b-bd02-0b814731293e" alt="Spaceship Selection" /> | <img src="https://github.com/user-attachments/assets/122aa03b-7b05-43ea-8f7b-b0e48029f7c0" alt="Gameplay Action" /> |
 
 ---
@@ -88,7 +88,7 @@ one_in_the_void/
 ---
 
 ## 🚀 Technical Disclosures & Credits
-This project was built by **Minhen** and team during the UM Game Jam 2026 using **Godot 4.3 (Jolt Physics)**.
+This project was built during the UM Game Jam 2026 using **Godot 4.3 (Jolt Physics)**.
 
 ### **AI Usage Disclosure**
 - **Coding**: Antigravity AI assisted with 3D physics integration, multi-viewport hangar rendering, and the "Silly Mode" remapping architecture.
