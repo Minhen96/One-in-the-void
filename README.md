@@ -9,6 +9,18 @@
 
 ---
 
+## 📸 Screenshots
+
+| Story Intro | Main Menu |
+| :---: | :---: |
+| <img src="https://github.com/user-attachments/assets/5ef5c44c-0a34-4857-ad1d-1050bc555e93" alt="Story Intro" /> | <img src="https://github.com/user-attachments/assets/85fa5dc7-cdce-4b13-9ce3-005b60d6f922" alt="Main Menu" /> |
+
+| Spaceship Selection | Gameplay Action |
+| :---: | :---: |
+| <img src="https://github.com/user-attachments/assets/7fef0497-475b-455b-bd02-0b814731293e" alt="Spaceship Selection" /> | <img src="https://github.com/user-attachments/assets/122aa03b-7b05-43ea-8f7b-b0e48029f7c0" alt="Gameplay Action" /> |
+
+---
+
 ## 🕹️ The Hook: "Losing Control"
 In this game, the theme is woven directly into the core mechanics. As your ship takes damage from the relentless meteorite field, it begins to malfunction:
 - **Drift**: Your stabilizers fail, causing the ship to pull in random directions.
@@ -31,14 +43,14 @@ Enabled via the **Main Menu toggle**, this mode replaces core sound effects with
 ---
 
 ## 🎮 Controls
-| Action | Keys |
-| :--- | :--- |
-| **Move up/down** | `W` / `S` or arrows |
-| **Move left/right** | `A` / `D` or arrows |
-| **Shoot rifle** | `Space` (hold to auto-fire) |
-| **Shoot rocket** | `R` (splash damage) |
-| **Special Skill** | `Q` |
-| **Pause** | `Esc` |
+| Action              | Keys                        |
+| :------------------ | :-------------------------- |
+| **Move up/down**    | `W` / `S` or arrows         |
+| **Move left/right** | `A` / `D` or arrows         |
+| **Shoot rifle**     | `Space` (hold to auto-fire) |
+| **Shoot rocket**    | `R` (splash damage)         |
+| **Special Skill**   | `Q`                         |
+| **Pause**           | `Esc` or `Enter`            |
 
 ---
 
@@ -48,11 +60,11 @@ Your mission follows a strict combat deployment path:
 - **Level Select** → `Beginner` | `Intermediate` | `Hard`
 - **Gameplay** → survive the course without running out of health
 
-| Level | Max Hits | Course Length | Spawn Interval | Meteor Speed |
-| :--- | :--- | :--- | :--- | :--- |
-| **Beginner** | 8 | 50m | 1.1 s | 11 u/s |
-| **Intermediate** | 5 | 80m | 0.65 s | 17 u/s |
-| **Hard** | 3 | 120m | 0.4 s | 24 u/s|
+| Level            | Max Hits | Course Length | Spawn Interval | Meteor Speed |
+| :--------------- | :------- | :------------ | :------------- | :----------- |
+| **Beginner**     | 8        | 50m           | 1.1 s          | 11 u/s       |
+| **Intermediate** | 5        | 80m           | 0.65 s         | 17 u/s       |
+| **Hard**         | 3        | 120m          | 0.4 s          | 24 u/s       |
 
 ---
 
