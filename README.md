@@ -1,6 +1,8 @@
 # ☄️ One in the Void
 **UM Game Jam 2026 Submission**
 
+[![GitHub Repository](https://img.shields.io/badge/GitHub-Minhen96%2FOne--in--the--void-181717?logo=github)](https://github.com/Minhen96/One-in-the-void)
+
 > "Integral hull breach. Navigation failure. You are alone, you are adrift, and you are losing control."
 
 **One in the Void** is a high-octane 3D space survival game where survival isn't just about shooting rocks—it's about fighting against your own failing machine.
@@ -74,7 +76,7 @@ one_in_the_void/
 ---
 
 ## 🚀 Technical Disclosures & Credits
-This project was built during the UM Game Jam 2026 using **Godot 4.3 (Jolt Physics)**.
+This project was built by **Minhen** and team during the UM Game Jam 2026 using **Godot 4.3 (Jolt Physics)**.
 
 ### **AI Usage Disclosure**
 - **Coding**: Antigravity AI assisted with 3D physics integration, multi-viewport hangar rendering, and the "Silly Mode" remapping architecture.
